@@ -1,0 +1,26 @@
+
+Krammer, F. (2020) ‘The human antibody response to influenza A virus infection and vaccination’, Nature Reviews Immunology, 20, pp. 383–397.
+Naz, A. et al. (2020) ‘Design of multi-epitope vaccines using immunoinformatics approaches’, Briefings in Bioinformatics, 21(4), pp. 1623–1638.
+Rappuoli, R. et al. (2020) ‘Reverse vaccinology 2.0: Human immunology instructs vaccine antigen design’, Journal of Experimental Medicine, 217(3).
+CDC (2026) 2025–2026 Flu Season | Influenza (Flu). Centers for Disease Control and Prevention, 7 Jan 2026. Available at: https://www.cdc.gov/flu/season/2025-2026.html
+CDC (2026) Influenza activity during the 2025–26 season, Centers for Disease Control and Prevention. Available at: https://www.cdc.gov/flu/whats-new/2025-2026-influenza-activity.html
+WHO (2025) Recommendations announced for influenza vaccine composition for the 2025–2026 northern hemisphere influenza season. World Health Organization, 28 Feb 2025. Available at: https://www.who.int/news/item/28-02-2025-recommendations-announced-for-influenza-vaccine-composition-for-the-2025-2026-northern-hemisphere-influenza-season
+Vlaicu O, Banica L, Hohan R, Surleac M, Florea D, Miron VD, Tudor A, Săndulescu O, Drăgănescu AC, Oțelea D, Paraschiv S. Antigenic Divergence from the Seasonal Vaccine of the Influenza Virus Strains Circulating in Romania During Three Successive Seasons (2021-2024). Microorganisms. 2024 Nov 19;12(11):2363. doi: 10.3390/microorganisms12112363. PMID: 39597751; PMCID: PMC11596464.
+Fossum, E., Rohringer, A., Aune, T. et al. Antigenic drift and immunity gap explain reduction in protective responses against influenza A(H1N1)pdm09 and A(H3N2) viruses during the COVID-19 pandemic: a cross-sectional study of human sera collected in 2019, 2021, 2022, and 2023. Virol J 21, 57 (2024). https://doi.org/10.1186/s12985-024-02326-w
+Corey, L., Mascola, J. R., Fauci, A. S., & Collins, F. S. (2020). A strategic approach to COVID-19 vaccine R&D. Science, 368(6494), 948–950.
+Excler, J. L., Saville, M., Berkley, S., & Kim, J. H. (2021). Vaccine development for emerging infectious diseases. Nature Medicine, 27, 591–600.
+Krammer, F. (2021). SARS-CoV-2 vaccines in development. Nature Reviews Immunology, 21, 475–484.
+Lurie, N., Saville, M., Hatchett, R., & Halton, J. (2020). Developing COVID-19 vaccines at pandemic speed. New England Journal of Medicine, 382, 1969–1973.
+Pronker, E. S., Weenen, T. C., Commandeur, H., Claassen, E. H. J. H. M., & Osterhaus, A. D. M. E. (2021). Risk in vaccine research and development quantified. Vaccine, 39(19), 2756–2764.
+N.Barquet and P. Domingo, “Smallpox: The Triumph over the Most Terrible of the Ministers of Death,” Annals of Internal Medicine 127, no. 8, Part 1 ( 1997 ): 635 –642.
+E.Jenner, Inquiry into the Causes and Effects of the Variolae Vaccine (London: Sampson Low, 1798 ), 45.
+The History Of Vaccines And Immunization: Familiar Patterns, New Challenges Alexandra Minna Stern and Howard Markel Health Affairs 2005 24:3, 611-621
+K.L. Seib, X. Zhao, R. Rappuoli,Developing vaccines in the era of genomics: a decade of reverse vaccinology,Clinical Microbiology and Infection,Volume 18, Supplement 5,2012,Pages 109-116,ISSN 1198-743X
+Thenin, S., Chauhan, G., Qamar, M. T., & Raghava, G. P. S. (2022). Multi-epitope vaccine design against SARS-CoV-2 using immunoinformatics and computational approaches. Scientific Reports, 12, Article 9213.
+Gupta, S., Kapoor, P., Chaudhary, K., Gautam, A., Kumar, R., Raghava, G. P. S., & Mishra, A. (2022). Designing multi-epitope vaccine against SARS-CoV-2 variants using immunoinformatics and structural vaccinology strategies. Frontiers in Immunology, 13, Article 839437.
+Roberts, J. E., & Krilov, L. R. (2022). Influenza viruses: Clinical features and management. Journal of Infectious Diseases and Public Health, 15(2), 85–94.
+design: Computational strategies for epitope prediction and vaccine development. Briefings in Bioinformatics, 23(4), bbac213.
+Martinelli, C. (2022). In silico vaccine design: A tutorial in immunoinformatics. Methods in Molecular Biology, 2410, 1–25.
+Rawat, K., Kumari, P., & Saha, L. (2023). Computational approaches in vaccine design and immunotherapy: Current perspectives and future prospects. Vaccines, 11(2), 221.
+Sethi, et al. (2024). Vaccine construction and physicochemical properties predicted by ExPASy ProtParam and Protein-Sol. Frontiers in Immunology.
+He, Y., Rappuoli, R., De Groot, A. S., & Chen, R. T. (2024). Development of a broad-spectrum multiepitope vaccine that protects mice against divergent seasonal influenza A and B virus challenge. Vaccine, 42(14), 2045–2057

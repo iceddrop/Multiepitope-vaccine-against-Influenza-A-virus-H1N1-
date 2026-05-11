@@ -1,0 +1,7 @@
+CAI-Value of the improved sequence:	GC-Content of the improved sequence:
+0.9766215534733818	47.91666666666667
+Chart
+Detailed Table View!
+
+GC-Content of Escherichia coli (strain K12):
+50.7340272413779

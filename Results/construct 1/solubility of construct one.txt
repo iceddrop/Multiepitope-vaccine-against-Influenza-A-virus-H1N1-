@@ -1,0 +1,8 @@
+
+  Predicted Solvent Accessibility
+
+Sequence	  20                  40                  60                  80                 100                 120                 140                 160                 180                 200                 220                 240                 260
+                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |        
+                MAKLTKELGTVMRSLGQNPTEAELQDMINEVDADGNGTIDFPEFLTMMARKMKDTDSEEEIREAFRVFDKDGNGYISAAELRHVMTNLGEKLTDEEVDEMIREADIDGDGQVNYEEFVQMMTAKEAAAKRTKSIISRKAAYKFKPEIAIRAAYITNKRTLDYGPGPGRTKSIISRKGFEMIWGPGPGQSVIAAGQSVVPVKLAADLKSTQNAIDEITKKKFKPEIAIRPKVRDQEKKRTLDYHDSNVKNKKIQLGNQNQTETCIQSVI
+Prediction	7102061023003113350466203410640176351303052004100421566443610240040004365130216202400451436133620430064015345240315101310343256554543243243034104574234003303542534032710230044033434264464443243444103031434243334204402653343332234414636744424234561444414234653233004427
+Values range from 0 (buried residue) to 9 (highly exposed residue)

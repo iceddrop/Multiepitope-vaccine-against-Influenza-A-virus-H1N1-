@@ -1,0 +1,6 @@
+ITNK 
+
+[Documentation / Reference]
+Number of amino acids: 304
+Theoretical pI: 9.55
+Molecular weight: 34045.79
